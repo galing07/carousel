@@ -1,7 +1,13 @@
+import React from 'react';
+
 export default function ProfileCard({ profile }) {
   return (
     <div className="w-80 bg-zinc-900 border border-white/10 rounded-3xl p-6 shadow-2xl text-center">
-      <img src={profile.avatar} alt="avatar" className="w-24 h-24 mx-auto rounded-full border-4 border-white" />
+      <img 
+        src={profile.avatar} 
+        alt="avatar" 
+        className="w-24 h-24 mx-auto rounded-full border-4 border-white" 
+      />
       <h2 className="text-2xl font-bold mt-4">{profile.name}</h2>
       <p className="text-zinc-400 mt-1 text-sm">{profile.bio}</p>
 
